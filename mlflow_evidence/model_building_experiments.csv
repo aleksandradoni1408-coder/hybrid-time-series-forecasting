@@ -1,0 +1,16 @@
+experiment,feature_count,mean_RMSLE,std_RMSLE,mean_MAE,total_runtime_seconds,source_notebook,source_cell_index,scope
+Trend + Fourier - 365 days,,0.44521076467114673,0.010930302178704412,94.89886438463549,,03_Hybrid_Time_Series (2).ipynb,28,3 chronological 16-day validation folds; exported notebook output
+Trend + Fourier - 730 days,,0.49470890721876426,0.011860447961589317,80.81801733354575,,03_Hybrid_Time_Series (2).ipynb,28,3 chronological 16-day validation folds; exported notebook output
+Seasonal Naive,,0.5207623292255098,0.0024180295606746885,74.45639560720404,,03_Hybrid_Time_Series (2).ipynb,28,3 chronological 16-day validation folds; exported notebook output
+Trend + Fourier - Full history,,0.7065095991677667,0.02628976754331783,613.0155594764637,,03_Hybrid_Time_Series (2).ipynb,28,3 chronological 16-day validation folds; exported notebook output
+Trend + Fourier - Excluding year-end dates,,0.4388967441191614,0.009201465433338742,75.1364558315858,10.752034357999946,03_Hybrid_Time_Series (2).ipynb,35,3 chronological 16-day validation folds; exported notebook output
+LightGBM + payday proximity,42,0.39025458533885465,0.007802986819930633,59.12735849780125,62.37780618300076,03_Hybrid_Time_Series (2).ipynb,73,3 chronological 16-day validation folds; exported notebook output
+Original LightGBM,40,0.39088729397770994,0.008991727564257855,59.10150701623965,62.38009825399968,03_Hybrid_Time_Series (2).ipynb,73,3 chronological 16-day validation folds; exported notebook output
+LightGBM without oil,41,0.3884902488707786,0.007894570332435343,58.67658122078671,68.65745487499953,03_Hybrid_Time_Series (2).ipynb,85,3 chronological 16-day validation folds; exported notebook output
+LightGBM + oil price change,45,0.3896308524115082,0.008465577636073683,59.23329154138262,75.37549863299955,03_Hybrid_Time_Series (2).ipynb,85,3 chronological 16-day validation folds; exported notebook output
+LightGBM + payday + promotion features,44,0.38968340086256276,0.008575703882033296,59.189688387349996,62.52856136600076,03_Hybrid_Time_Series (2).ipynb,85,3 chronological 16-day validation folds; exported notebook output
+LightGBM without time index,40,0.38954263021231506,0.008571624544003648,58.69086573187618,68.77710887600006,03_Hybrid_Time_Series (2).ipynb,90,3 chronological 16-day validation folds; exported notebook output
+LightGBM without promotions,38,0.3987903481842692,0.008632441442416813,59.37286322009223,76.96344798000064,03_Hybrid_Time_Series (2).ipynb,90,3 chronological 16-day validation folds; exported notebook output
+Hybrid - Forecast as feature,,0.3873071993840871,0.009619246319724361,58.22427865642127,,03_Hybrid_Time_Series (2).ipynb,117,3 chronological 16-day validation folds; exported notebook output
+Hybrid - Expanding residual,,0.39536031979535496,0.011519034909742746,59.95640057485408,,03_Hybrid_Time_Series (2).ipynb,117,3 chronological 16-day validation folds; exported notebook output
+Hybrid - Rolling residual,,0.39952399910330233,0.01463794751019393,62.99842366469068,,03_Hybrid_Time_Series (2).ipynb,117,3 chronological 16-day validation folds; exported notebook output
